@@ -4,7 +4,7 @@ Turn a multi-panel trifold PDF into US Letter pages: **one panel per page**, at 
 
 Useful when a zine or brochure flat is too wide for letter paper and scaling the whole sheet makes the type unreadable. Built for Limithron's [PARROT BORG](https://www.patreon.com/limithron/posts/parrot-borg-165117067) pamphlet (unofficial; not affiliated with Limithron LLC).
 
-Announced on [FutureHax Patreon](https://www.patreon.com/c/r2plays).
+Announced on [FutureHax Patreon](https://www.patreon.com/r2plays/posts/release-trifold-165272337).
 
 ## Requirements
 
